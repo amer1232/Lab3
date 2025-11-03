@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clean Layout</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+background-image: url('LabWebDevPic.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: #333;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      width: 100%;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    .logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo img {
+      height: 70px;
+    }
+
+    .navigation {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      background-color: #007bff;
+      border-radius: 8px;
+      padding: 12px 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .navigation a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .navigation a:hover {
+      color: #dfe6e9;
+    }
+
+    .header {
+      background: linear-gradient(to right, #74b9ff, #0984e3);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      border-radius: 8px;
+      font-size: 1.3em;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .content {
+      display: flex;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .side_bar {
+      flex-basis: 25%;
+      background-color: #dfe6e9;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .body_area {
+      flex-basis: 75%;
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      width: 25%;
+      background-color: #f1f2f6;
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    .profile-img {
+      width: 120px;
+      border-radius: 10px;
+    }
+
+    .footer {
+      background-color: #007bff;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="UTHM.png" alt="UTHM Logo" />
+    </div>
+
+    <div class="navigation">
+      <a href="hobbies.html">My Hobbies</a>
+      <a href="campuslife.html">My Campus Life</a>
+    </div>
+
+    <div class="header">
+      <p>Welcome to My Personal Page</p>
+    </div>
+
+    <div class="content">
+      <div class="side_bar">
+        <h3>Social Media</h3><br>
+
+        <p><strong>Linkedin Profile: </strong></p>
+        <a href="https://www.linkedin.com/in/mohammad-amer-9a6b20334/" target="_blank" title="Visit LinkedIn">My LinkedIn</a><br>
+        <br>
+        <p><strong>GitHub Profile: </strong></p>
+        <a href="https://github.com/amer1232/" target="_blank" title="Visit GitHub">My GitHub</a>
+      </div>
+
+      <div class="body_area">
+        <h3>About Me</h3>
+        <table>
+          <tr>
+            <th>Name</th>
+            <td>Mohammad Amer bin Mohd Khairul Azmi</td>
+            <td rowspan="4" style="text-align:center;"><img src="GambarAmerEncem.jpg" alt="Amer Photo" class="profile-img"></td>
+          </tr>
+          <tr>
+            <th>Date of Birth</th>
+            <td>3 November 2004</td>
+          </tr>
+          <tr>
+            <th>Religion</th>
+            <td>Islam</td>
+          </tr>
+          <tr>
+            <th>Race</th>
+            <td>Malay</td>
+          </tr>
+          <tr>
+            <th>Address</th>
+            <td colspan="2">
+              <strong>Street:</strong> No 45, Lorong Seri Inderapura 47, 25150<br>
+              <strong>Town:</strong> Inderapura<br>
+              <strong>District:</strong> Kuantan<br>
+              <strong>State:</strong> Pahang
+            </td>
+          </tr>
+          <tr>
+            <th>Contact</th>
+            <td colspan="2">
+              <strong>Mobile Phone:</strong> 0197248041<br>
+              <strong>Social Media:</strong> amr.khrul<br>
+            </td>
+          </tr>
+          <tr>
+            <th>Course and Institution</th>
+            <td colspan="2">Software Engineering at UTHM</td>
+          </tr>
+          <tr>
+            <th>Programming Skills</th>
+            <td colspan="2">Java, C++, MySQL</td>
+          </tr>
+          <tr>
+            <th>Hobbies</th>
+            <td colspan="2">Playing video games</td>
+          </tr>
+          <tr>
+            <th>2025 Wishlist</th>
+            <td colspan="2">Improve myself in every aspect</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="footer">&copy; Amer 2025</div>
+  </div>
+</body>
+</html>

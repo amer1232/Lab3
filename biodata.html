@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); color: #e0e0e0; font-family: 'Poppins', sans-serif; min-height: 100vh; }
+        .container { display: flex; flex-direction: column; min-height: 100vh; width: 100%; padding: 20px; gap: 15px; max-width: 1400px; margin: 0 auto; }
+
+        .logo { background: linear-gradient(45deg, #ff00cc, #3333ff); color: white; font-family: 'Orbitron', sans-serif; font-size: 2.2rem; font-weight: 700; text-align: center; padding: 20px; border-radius: 20px; box-shadow: 0 10px 30px rgba(255, 0, 204, 0.4); text-shadow: 0 0 15px rgba(255, 255, 255, 0.8); animation: pulse 2s infinite; letter-spacing: 2px; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+
+        .navigation { display: flex; justify-content: center; gap: 30px; padding: 15px 0; background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border-radius: 50px; box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3); border: 1px solid rgba(255, 255, 255, 0.2); }
+        .navigation a { text-decoration: none; color: #ffffff; font-weight: 600; font-size: 1.1rem; padding: 12px 28px; border-radius: 50px; transition: all 0.4s ease; position: relative; overflow: hidden; }
+        .navigation a::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent); transition: 0.6s; }
+        .navigation a:hover { background: linear-gradient(45deg, #ff00cc, #00ffff); color: #000; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(255, 0, 204, 0.5); }
+        .navigation a:hover::before { left: 100%; }
+
+        .header { background: linear-gradient(135deg, #8e2de2, #4a00e0); color: white; font-size: 2rem; font-weight: 600; text-align: center; padding: 25px; border-radius: 20px; box-shadow: 0 15px 35px rgba(142, 45, 226, 0.4); letter-spacing: 1px; animation: float 3s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+
+        .content { display: flex; flex-direction: row; gap: 20px; min-height: 350px; margin-top: 10px; }
+        .side_bar { flex-basis: 22%; background: rgba(255, 255, 255, 0.08); backdrop-filter: blur(12px); padding: 25px 20px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); border: 1px solid rgba(255, 255, 255, 0.15); transition: transform 0.3s ease; }
+        .side_bar:hover { transform: translateX(5px); }
+        .side_bar p { margin: 18px 0; font-size: 1.1rem; }
+        .side_bar a { color: #00ffff; text-decoration: none; font-weight: 600; position: relative; transition: color 0.3s ease; }
+        .side_bar a::after { content: '→'; margin-left: 8px; opacity: 0; transition: 0.3s; }
+        .side_bar a:hover { color: #ff00cc; }
+        .side_bar a:hover::after { opacity: 1; margin-left: 12px; }
+
+        .body_area { flex-basis: 75%; background: rgba(255, 255, 255, 0.12); backdrop-filter: blur(15px); padding: 40px; border-radius: 25px; box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4); border: 1px solid rgba(255, 255, 255, 0.2); color: #ffffff; display: flex; gap: 30px; align-items: center; }
+        .profile-pic { width: 220px; height: 220px; border-radius: 50%; overflow: hidden; border: 6px solid #8e2de2; box-shadow: 0 0 30px rgba(142, 45, 226, 0.6); }
+        .profile-pic img { width: 100%; height: 100%; object-fit: cover; }
+        .bio-details h2 { font-family: 'Orbitron', sans-serif; font-size: 2.5rem; background: linear-gradient(90deg, #8e2de2, #4a00e0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 20px; }
+        .bio-details p { margin: 12px 0; font-size: 1.1rem; }
+        .bio-details strong { color: #ff00cc; }
+
+        .footer { background: linear-gradient(45deg, #1a1a2e, #16213e); color: #aaa; text-align: center; padding: 18px; font-size: 0.95rem; border-radius: 15px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); border-top: 1px solid #8e2de2; margin-top: auto; }
+
+        @media (max-width: 992px) { .content { flex-direction: column; } .side_bar, .body_area { flex-basis: 100%; } .body_area { flex-direction: column; text-align: center; } .profile-pic { margin: 0 auto 20px; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">My Personal Website</div>
+
+    <div class="navigation">
+        <a href="index.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="campuslife.html">Campus Life</a>
+    </div>
+
+    <div class="header">About Me</div>
+
+    <div class="content">
+        <div class="side_bar">
+            <p>➡ <a href="index.html">Home</a></p>
+            <p>➡ <a href="biodata.html">Biodata</a></p>
+            <p>➡ <a href="hobbies.html">Hobbies</a></p>
+            <p>➡ <a href="campuslife.html">Campus Life</a></p>
+        </div>
+
+        <div class="body_area">
+            <div class="profile-pic">
+                <img src="https://via.placeholder.com/220" alt="Amer">
+            </div>
+            <div class="bio-details">
+                <h2>Amer Mohammad Amer bin Mohd Khairul Azmi</h2>
+                <p><strong>Umur:</strong> 21 years old</p>
+                <p><strong>Campus:</strong> UTHM, Parit Raja</p>
+                <p><strong>Course:</strong> </p>
+                <p><strong>Interest:</strong> AI, Web Dev, Cyber Security, Gaming</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">&copy; 2025 Amer</div>
+</div>
+
+</body>
+</html>

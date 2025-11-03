@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Campus Life</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+background-image: url('LabWebDevPic.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: #333;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      width: 100%;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    .logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo img {
+      height: 70px;
+    }
+
+    .navigation {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      background-color: #007bff;
+      border-radius: 8px;
+      padding: 12px 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .navigation a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .navigation a:hover {
+      color: #dfe6e9;
+    }
+
+    .header {
+      background: linear-gradient(to right, #74b9ff, #0984e3);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      border-radius: 8px;
+      font-size: 1.3em;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .content {
+      display: flex;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .side_bar {
+      flex-basis: 25%;
+      background-color: #dfe6e9;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .body_area {
+      flex-basis: 75%;
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .campus-card {
+      display: flex;
+      align-items: center;
+      background-color: #f1f2f6;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .campus-card img {
+      width: 200px;
+      border-radius: 8px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .campus-text {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .footer {
+      background-color: #007bff;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 768px) {
+      .campus-card {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .campus-card img {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="UTHM.png" alt="UTHM Logo" />
+    </div>
+
+    <div class="navigation">
+      <a href="index.html">About Me</a>
+      <a href="hobbies.html">My Hobbies</a>
+    </div>
+
+    <div class="header">
+      <p>My Campus Life at UTHM</p>
+    </div>
+
+    <div class="content">
+      <div class="side_bar">
+       <h3>Social Media</h3><br>
+
+        <p><strong>Linkedin Profile: </strong></p>
+        <a href="https://www.linkedin.com/in/mohammad-amer-9a6b20334/" target="_blank" title="Visit LinkedIn">My LinkedIn</a><br>
+        <br>
+        <p><strong>GitHub Profile: </strong></p>
+        <a href="https://github.com/amer1232/" target="_blank" title="Visit GitHub">My GitHub</a>
+      </div>
+
+      <div class="body_area">
+        <h3>Life as a UTHM Student 🎓</h3>
+
+        <div class="campus-card">
+          <img src="groupproject.jpg" alt="Classmates">
+          <div class="campus-text">
+            <h4>Group Projects and Collaboration</h4>
+            <p>Working with my classmates on projects helps me improve communication and teamwork skills. We share ideas, code together, and overcome challenges as a team.</p>
+          </div>
+        </div>
+
+        <div class="campus-card">
+          <img src="uthmview.jpeg" alt="Campus View">
+          <div class="campus-text">
+            <h4>Beautiful Campus Environment</h4>
+            <p>UTHM offers a peaceful and modern learning environment. I enjoy walking around the lake and relaxing between classes with my friends.</p>
+          </div>
+        </div>
+
+        <div class="campus-card">
+          <img src="chill.jpg" alt="Lab Work">
+          <div class="campus-text">
+            <h4>Hands-On Lab Experience</h4>
+            <p>Our software engineering labs allow me to apply what I learn in class to real-world scenarios — from programming exercises to mini-projects using Java and MySQL.</p>
+          </div>
+        </div>
+
+        <div class="campus-card">
+          <img src="dinspict.JPG" alt="Campus Event">
+          <div class="campus-text">
+            <h4>Participating in Campus Events</h4>
+            <p>I often join faculty and club events that improve soft skills and connect me with other students. These activities make campus life more exciting and fulfilling.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">&copy; Amer 2025</div>
+  </div>
+</body>
+</html>

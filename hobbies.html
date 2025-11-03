@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Hobbies</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-image: url('LabWebDevPic.jpg'); /* background picture */
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      color: #333;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      width: 100%;
+      gap: 10px;
+      padding: 10px;
+      backdrop-filter: brightness(0.97); /* subtle brightness layer for readability */
+    }
+
+    .logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo img {
+      height: 70px;
+    }
+
+    .navigation {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      background-color: #007bff;
+      border-radius: 8px;
+      padding: 12px 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .navigation a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .navigation a:hover {
+      color: #dfe6e9;
+    }
+
+    .header {
+      background: linear-gradient(to right, #74b9ff, #0984e3);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      border-radius: 8px;
+      font-size: 1.3em;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .content {
+      display: flex;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .side_bar {
+      flex-basis: 25%;
+      background-color: rgba(223, 230, 233, 0.9);
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .body_area {
+      flex-basis: 75%;
+      background-color: rgba(255, 255, 255, 0.95);
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    /* --- HOBBY CARD LAYOUT --- */
+    .hobby-card {
+      display: flex;
+      align-items: center;
+      background-color: #f1f2f6;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+      gap: 15px;
+    }
+
+    .hobby-card img {
+      width: 200px; /* image size */
+      height: auto;
+      border-radius: 8px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .hobby-text {
+      flex: 1;
+    }
+
+    /* --- Responsive for smaller screens --- */
+    @media (max-width: 768px) {
+      .hobby-card {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hobby-card img {
+        width: 80%;
+      }
+    }
+
+    .footer {
+      background-color: #007bff;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="UTHM.png" alt="UTHM Logo" />
+    </div>
+
+    <div class="navigation">
+      <a href="index.html">About Me</a>
+      <a href="campuslife.html">My Campus Life</a>
+    </div>
+
+    <div class="header">
+      <p>My Hobbies & Interests</p>
+    </div>
+
+    <div class="content">
+      <div class="side_bar">
+        <h3>Social Media</h3><br>
+
+        <p><strong>Linkedin Profile: </strong></p>
+        <a href="https://www.linkedin.com/in/mohammad-amer-9a6b20334/" target="_blank" title="Visit LinkedIn">My LinkedIn</a><br>
+        <br>
+        <p><strong>GitHub Profile: </strong></p>
+        <a href="https://github.com/amer1232/" target="_blank" title="Visit GitHub">My GitHub</a>
+      </div>
+
+      <div class="body_area">
+        <h3>What I Love Doing 🎮</h3>
+
+        <div class="hobby-card">
+          <img src="CatGame.jpg" alt="Playing Games">
+          <div class="hobby-text">
+            <h4>Playing Video Games</h4>
+            <p>I enjoy playing both competitive and story-driven games. Gaming helps me relax and also improves my problem-solving and reflex skills.</p>
+          </div>
+        </div>
+
+        <div class="hobby-card">
+          <img src="CatCode.jpg" alt="Coding">
+          <div class="hobby-text">
+            <h4>Exploring Programming</h4>
+            <p>As a Software Engineering student, I love experimenting with new programming languages and building small projects in Java, C++, and MySQL.</p>
+          </div>
+        </div>
+
+        <div class="hobby-card">
+          <img src="CatGym.jpg" alt="Travel">
+          <div class="hobby-text">
+            <h4>Workout and Exercise</h4>
+            <p>Staying active through regular workouts and exercise has become one of my favorite routines. It helps me build strength, improve focus, and maintain a positive mindset. Whether it’s lifting weights, jogging, or doing home workouts, I enjoy challenging myself and tracking my progress over time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">&copy; Amer 2025</div>
+  </div>
+</body>
+</html>
